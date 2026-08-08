@@ -30,7 +30,7 @@ It provides device discovery, vulnerability detection, CVE-driven patch recommen
 ## Installation
 
 ```bash
-git clone https://github.com/sokolov980/iot-security-assistant.git
+git clone https://github.com/asing5471/iot-security-assistant.git
 cd iot-security-assistant
 pip install -r requirements/base.txt
 ```
